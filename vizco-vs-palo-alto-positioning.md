@@ -12,6 +12,8 @@ Palo Alto just proved our thesis and vacated our seat in the same week. Proved t
 
 The one-line version for TV: **"Palo Alto built the checkpoint. We're the system of record. Checkpoints inspect traffic; systems of record testify."**
 
+And the seat comes with an engine the pure-security players don't have: because we sit at the policy decision point, we right-size AI spend as a byproduct — routing every workload to the cheapest *compliant* model. Governance that pays for itself is a different sale than governance bought under duress.
+
 And the market just told us what the neutral seat is worth: Google paid **$32B for Wiz** in March precisely because it was the independent security layer across clouds — and analysts called the deal ["the end of the neutral era" in cloud security](https://securitybrief.com.au/story/google-s-usd-32b-wiz-acquisition-sparks-concerns-over-cloud-security-neutrality). In AI governance, that seat is still open.
 
 ---
@@ -43,7 +45,7 @@ Three things became true on July 16 that were only trends before:
 
 ---
 
-## 3. Why Vizco is still different — five pillars
+## 3. Why Vizco is still different — six pillars
 
 ### Pillar 1: Independence is a feature Palo Alto cannot ship
 
@@ -72,6 +74,18 @@ Panos's most under-appreciated point: AI Access Security and Enterprise DLP are 
 ### Pillar 5: We're additive to the ecosystem — including to Palo Alto
 
 This is the "regardless of Palo Alto's gateway" answer, and it should be said without hedging: **every gateway that ships makes Vizco more valuable, because every gateway is another enforcement point that needs one policy source and one evidence spine above it.** Write the policy once in Vizco; distribute it to Prisma AIRS, Zscaler, Purview, LiteLLM, Kong; collect the enforcement telemetry back into one audit record. That's the OPA/Okta pattern — the decision layer is separate from, and multiplies the value of, every enforcement point beneath it. Concretely: a Prisma AIRS customer with SAP, Workday, home-grown agents, and a RAG platform still has three uncovered vectors and no independent evidence layer — *that customer is our best prospect, not a lost one.* Palo Alto closing vectors 1/2/6 cleans up the noise and leaves the structural gaps lit. We should build the Prisma AIRS integration and say so publicly; nothing communicates "different layer" faster than integrating with the thing everyone assumes is your competitor.
+
+### Pillar 6: Cost optimization is the Trojan horse — governance that pays for itself
+
+The cost work we're already doing moves to the front of the story now, and it's not a pivot into FinOps — it's the same engine wearing a second hat. Three claims, in order of strength:
+
+**The mechanics are free.** Whoever sits at the policy decision point already sees every request's identity, model, token counts, and outcome. Cost telemetry, per-team/per-agent/per-use-case attribution, chargeback, and spend-anomaly detection ("this agent's consumption 40×'d overnight" — which is a *security* signal as much as a cost one) are exhaust from rails we've already built. Chompute needs a product to see this; we get it as a byproduct. No second integration, no second agent, no second procurement cycle.
+
+**Ours is the only risk-aware cost optimization.** Chompute and the gateway routers optimize to the cheapest token. We optimize to the cheapest **compliant** token: the policy engine constrains the candidate set first — data class, residency, provider terms, model risk tier — then optimizes price and latency inside that boundary. A pure cost router will happily send your M&A memo to whichever provider is running a discount this week; that isn't optimization, it's a liability with a coupon. Constraint-first routing is a *harder* technical problem than price-first routing, and it's one neither the FinOps players (no policy engine) nor Palo Alto (no cost mandate — they charge for inspection, they don't save you inference spend) is positioned to own. Right-sizing models per use case routinely takes 20–40% out of inference bills in this market; doing it *inside* the compliance boundary is the version an enterprise can actually deploy.
+
+**It transforms the sale.** Governance software has always been a cost center bought under duress after an incident or before an audit. A governance layer that shows up with hard-dollar savings funds itself: the CFO co-signs the CISO's purchase order, and renewal is defended by the P&L, not by fear. Strategically this closes two doors at once — it neutralizes Chompute ("we do that, as exhaust, with policy attached") and takes the cost narrative off Palo Alto's table before they reach for it. Discipline stays intact: we're not building commitment management or spend forecasting depth, and cost is a first-class *output* of the platform, not a separate SKU.
+
+The line: **"Security products get renewed out of fear. Ours gets renewed out of the P&L."**
 
 ---
 
@@ -104,7 +118,44 @@ The AI version writes itself: the perimeter vendors (Palo Alto), the clouds (Bed
 
 ---
 
-## 6. Squawk Box ammo
+## 6. The lines that lock it in
+
+Definitive statements. Each stands alone; each closes a specific door. Use them to end an answer, not to open one — the aura comes from landing the line and stopping.
+
+**On independence — why Palo Alto's entry doesn't touch us:**
+
+1. **"Enforcement can be bought. Independence can't."**
+2. **"Checkpoints inspect traffic. Systems of record testify."**
+3. **"Nobody has ever been audited by their firewall."**
+4. **"You can swap your firewall. You can't swap five years of audit history."**
+5. **"The vendor grading its own homework is not an audit. That's not an insult — it's a definition."**
+
+**On coverage — why the gateway can't reach our ground:**
+
+6. **"The gateway sees packets. We see purpose."**
+7. **"You can't put a firewall inside someone else's cloud. We never needed to."**
+8. **"Palo Alto wins the network path. We win the question the regulator asks."**
+9. **"There's no recall button on a prompt. There is a record of whether it was allowed to leave — if you have us."**
+
+**On position — why the market comes to us:**
+
+10. **"When everyone claims the control plane, the market pays for the trust plane."**
+11. **"Every gateway that ships makes us more valuable. That's not resilience — that's position."**
+12. **"The last neutral layer sold for thirty-two billion dollars. We're building the next one."**
+
+**On cost — the door-opener:**
+
+13. **"The cheapest token is the one that doesn't cost you a lawsuit."**
+14. **"Security products get renewed out of fear. Ours gets renewed out of the P&L."**
+15. **"Everyone else makes AI cheaper or safer. We're the layer that refuses to make you choose."**
+
+**The closer — why we win regardless of what ships next:**
+
+16. **"Models change every quarter. Vendors get acquired every year. The obligation to prove what your AI did never goes away. We sell the part that never goes away."**
+
+---
+
+## 7. Squawk Box ammo
 
 Bloomberg's audience is investors, not CISOs. The job is one clean thesis, three soundbites, and clean answers to the two hostile questions. No acronyms (PDP, PEP, SASE, DSPM stay off air).
 
@@ -121,6 +172,7 @@ Bloomberg's audience is investors, not CISOs. The job is one clean thesis, three
 5. **"Four months ago the neutral layer in cloud security sold to Google for thirty-two billion dollars. That's the market price of the independent seat. In AI, that seat is still open."**
 6. **"Everyone now calls themselves the AI control plane — Palo Alto's launch blog uses those exact words. When everyone claims the control plane, the scarce thing is the trust plane: the one party in the stack with no conflict of interest."**
 7. On regulation: **"Regulators don't ask for your firewall logs. They ask for your AI inventory, your policies, and proof they were enforced. That's not a security product — that's a system of record, and it has to come from someone the regulator can treat as independent of the controls it's attesting."**
+8. On cost: **"The same engine that enforces our customers' AI policies right-sizes their AI spend — because we already see every request. We route to the cheapest *compliant* model, not just the cheapest one. The cheapest token is the one that doesn't cost you a lawsuit."**
 
 ### The four questions (Panos's three, sharpened, plus ours — for "what should a CISO ask?")
 
@@ -138,10 +190,13 @@ Bloomberg's audience is investors, not CISOs. The job is one clean thesis, three
 > "Wiz was called a feature of AWS right up until Google paid thirty-two billion for it. The independent layer across platforms is historically where the category-defining company gets built — Okta next to Microsoft, Datadog next to AWS, Wiz next to all of them. We're building that layer for AI governance. What buyers pay for is precisely that it's *not* inside any one platform."
 
 **"How is this different from Chompute / other 'AI control planes'?"**
-> "Chompute helps the CFO control AI spend — a real problem, cost seat. The gateways help route traffic — enforcement seat. We hold the risk-and-evidence seat: which data, which authority, which policy, and can you prove it to a regulator or a board. Different buyer, different budget, and it's the budget regulation is growing."
+> "Chompute helps the CFO control AI spend — a real problem, cost seat. The gateways help route traffic — enforcement seat. We hold the risk-and-evidence seat: which data, which authority, which policy, and can you prove it to a regulator or a board. And because we sit at the decision point, we do the cost piece as a byproduct — with one difference that matters: we optimize spend *inside* the compliance boundary. A pure cost router sends your deal memo to whoever's cheapest this week. Different buyer, different budget, and it's the budget regulation is growing."
 
 **"What's the market?"**
 > "Every company subject to the EU AI Act, model-risk rules, or board AI oversight — which is every large enterprise — needs an AI inventory, enforced policy, and audit evidence within the next two years. That budget line didn't exist in 2024. It's the fastest-forming line item in enterprise software, and it isn't the firewall budget."
+
+**"What's the ROI? Governance sounds like a cost center."**
+> "It was, historically — that's exactly what we changed. Because our platform sees every AI request to enforce policy, it also right-sizes the spend: routing each workload to the most economical model that's compliant for that data typically cuts inference bills by double digits. Our customers' CFOs co-sign the purchase, and renewals are defended by the P&L, not by fear of an audit. Security products get renewed out of fear. Ours gets renewed out of the P&L."
 
 ### What NOT to say on air
 
@@ -153,12 +208,13 @@ Bloomberg's audience is investors, not CISOs. The job is one clean thesis, three
 
 ---
 
-## 7. Actions this week
+## 8. Actions this week
 
 1. **Deck:** replace the competitive slide with the §4 matrix (Palo Alto column: tunable/partial/structural per vector; Vizco column; independence row). Send Panos the matrix today — it's the slide he asked for, built to concede first.
 2. **Product:** prioritize the Prisma AIRS AI Gateway integration (policy distribution + telemetry ingestion) and say so publicly — nothing establishes "different layer" faster than shipping the integration everyone assumed was a rivalry.
-3. **Language:** retire "AI control plane" from all our materials (both Chompute and Palo Alto now claim it verbatim); standardize on **the independent AI governance layer / the AI trust plane** — "governed, proven, independent."
-4. **Panos prep:** 30-minute run-through against the Hostile Q&A above; he leads with soundbite 1, lands 5 (the Wiz comp) for the investor audience, and closes on 7 (regulation). The matrix goes with him as the leave-behind if producers want a graphic.
+3. **Cost story:** package the cost work as proof, not promise — a one-slide savings dashboard (per-team attribution, compliant-routing savings %) and an ROI calculator for the deck. Pilot metric to standardize: *inference savings achieved within policy*. This is the CFO's slide; the matrix is the CISO's.
+4. **Language:** retire "AI control plane" from all our materials (both Chompute and Palo Alto now claim it verbatim); standardize on **the independent AI governance layer / the AI trust plane** — "governed, proven, independent."
+5. **Panos prep:** 30-minute run-through against the Hostile Q&A above; he leads with soundbite 1, lands 5 (the Wiz comp) and 8 (cost) for the investor audience, closes on §6 line 16 ("we sell the part that never goes away"). The matrix goes with him as the leave-behind if producers want a graphic.
 
 ---
 
